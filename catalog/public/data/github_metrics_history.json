@@ -1190,6 +1190,24 @@
           "created_at": "2025-06-13T13:37:34Z",
           "updated_at": "2026-09-30T22:13:23Z",
           "topics": []
+        },
+        {
+          "repo_id": "VectorInstitute/midst-toolkit",
+          "name": "midst-toolkit",
+          "timestamp": "2026-12-07T12:02:53.035270+00:00",
+          "stars": 7,
+          "forks": 2,
+          "watchers": 0,
+          "open_issues": 5,
+          "size": 1119651,
+          "views_14d": 92,
+          "unique_visitors_14d": 10,
+          "clones_14d": 533,
+          "unique_cloners_14d": 138,
+          "language": "Python",
+          "created_at": "2025-06-13T13:37:34Z",
+          "updated_at": "2026-09-30T22:13:23Z",
+          "topics": []
         }
       ]
     },
@@ -3175,6 +3193,36 @@
             "pytorch",
             "transformers"
           ]
+        },
+        {
+          "repo_id": "VectorInstitute/atomgen",
+          "name": "atomgen",
+          "timestamp": "2026-12-07T12:02:59.666162+00:00",
+          "stars": 10,
+          "forks": 1,
+          "watchers": 2,
+          "open_issues": 6,
+          "size": 3190,
+          "views_14d": 6,
+          "unique_visitors_14d": 6,
+          "clones_14d": 145,
+          "unique_cloners_14d": 103,
+          "language": "Python",
+          "created_at": "2024-04-11T01:22:34Z",
+          "updated_at": "2026-06-19T01:27:20Z",
+          "topics": [
+            "ai-for-science",
+            "atomistic-machine-learning",
+            "atomistic-models",
+            "atomistic-simulations",
+            "fine-tuning",
+            "huggingface",
+            "machine-learning",
+            "materials-science",
+            "pretrained-models",
+            "pytorch",
+            "transformers"
+          ]
         }
       ]
     },
@@ -4494,6 +4542,26 @@
           "unique_visitors_14d": 7,
           "clones_14d": 34,
           "unique_cloners_14d": 33,
+          "language": "Jupyter Notebook",
+          "created_at": "2023-03-20T16:43:29Z",
+          "updated_at": "2026-10-21T07:33:41Z",
+          "topics": [
+            "anomaly-detection"
+          ]
+        },
+        {
+          "repo_id": "VectorInstitute/anomaly-detection",
+          "name": "anomaly-detection",
+          "timestamp": "2026-12-07T12:03:15.295822+00:00",
+          "stars": 10,
+          "forks": 1,
+          "watchers": 20,
+          "open_issues": 0,
+          "size": 15604,
+          "views_14d": 12,
+          "unique_visitors_14d": 7,
+          "clones_14d": 50,
+          "unique_cloners_14d": 40,
           "language": "Jupyter Notebook",
           "created_at": "2023-03-20T16:43:29Z",
           "updated_at": "2026-10-21T07:33:41Z",
@@ -6881,6 +6949,42 @@
             "omop-cdm",
             "physionet"
           ]
+        },
+        {
+          "repo_id": "VectorInstitute/cyclops",
+          "name": "cyclops",
+          "timestamp": "2026-12-07T12:02:45.737640+00:00",
+          "stars": 97,
+          "forks": 19,
+          "watchers": 8,
+          "open_issues": 17,
+          "size": 27774,
+          "views_14d": 126,
+          "unique_visitors_14d": 103,
+          "clones_14d": 1455,
+          "unique_cloners_14d": 257,
+          "language": "Python",
+          "created_at": "2022-02-21T21:15:08Z",
+          "updated_at": "2026-10-25T20:58:55Z",
+          "topics": [
+            "clinical-data",
+            "clinical-decision-support",
+            "clinical-research",
+            "data-drift",
+            "deep-learning",
+            "drift-detection",
+            "eicu-crd",
+            "electronic-health-record",
+            "electronic-medical-record",
+            "evaluation",
+            "healthcare",
+            "machine-learning",
+            "mimic-iii",
+            "mimic-iv",
+            "model-monitoring",
+            "omop-cdm",
+            "physionet"
+          ]
         }
       ]
     },
@@ -8200,6 +8304,26 @@
           "unique_visitors_14d": 0,
           "clones_14d": 11,
           "unique_cloners_14d": 7,
+          "language": "Jupyter Notebook",
+          "created_at": "2022-06-09T21:10:48Z",
+          "updated_at": "2025-05-13T20:17:43Z",
+          "topics": [
+            "recommender-system"
+          ]
+        },
+        {
+          "repo_id": "VectorInstitute/recommender-systems",
+          "name": "recommender-systems",
+          "timestamp": "2026-12-07T12:02:57.809172+00:00",
+          "stars": 6,
+          "forks": 0,
+          "watchers": 30,
+          "open_issues": 1,
+          "size": 27200,
+          "views_14d": 3,
+          "unique_visitors_14d": 1,
+          "clones_14d": 63,
+          "unique_cloners_14d": 20,
           "language": "Jupyter Notebook",
           "created_at": "2022-06-09T21:10:48Z",
           "updated_at": "2025-05-13T20:17:43Z",
@@ -9788,6 +9912,30 @@
           "language": "Python",
           "created_at": "2025-01-17T20:04:22Z",
           "updated_at": "2026-11-19T18:24:29Z",
+          "topics": [
+            "deep-learning",
+            "federated-learning",
+            "llms",
+            "machine-learning",
+            "rag"
+          ]
+        },
+        {
+          "repo_id": "VectorInstitute/fed-rag",
+          "name": "fed-rag",
+          "timestamp": "2026-12-07T12:03:06.117285+00:00",
+          "stars": 149,
+          "forks": 29,
+          "watchers": 6,
+          "open_issues": 55,
+          "size": 13687,
+          "views_14d": 71,
+          "unique_visitors_14d": 67,
+          "clones_14d": 6047,
+          "unique_cloners_14d": 193,
+          "language": "Python",
+          "created_at": "2025-01-17T20:04:22Z",
+          "updated_at": "2026-12-05T14:17:27Z",
           "topics": [
             "deep-learning",
             "federated-learning",
@@ -11681,6 +11829,43 @@
             "time-to-event",
             "transformers"
           ]
+        },
+        {
+          "repo_id": "VectorInstitute/odyssey",
+          "name": "odyssey",
+          "timestamp": "2026-12-07T12:03:22.016829+00:00",
+          "stars": 64,
+          "forks": 17,
+          "watchers": 4,
+          "open_issues": 7,
+          "size": 115884,
+          "views_14d": 110,
+          "unique_visitors_14d": 56,
+          "clones_14d": 2196,
+          "unique_cloners_14d": 548,
+          "language": "Python",
+          "created_at": "2023-12-01T15:46:32Z",
+          "updated_at": "2026-11-12T01:27:21Z",
+          "topics": [
+            "clinical-ai",
+            "concept-bottleneck",
+            "ehr",
+            "eicu",
+            "electronic-health-records",
+            "foundation-models",
+            "healthcare",
+            "interpretability",
+            "machine-learning",
+            "mamba",
+            "medical-informatics",
+            "meds",
+            "mimic-iv",
+            "pytorch",
+            "state-space-models",
+            "survival-analysis",
+            "time-to-event",
+            "transformers"
+          ]
         }
       ]
     },
@@ -13325,6 +13510,31 @@
           "unique_visitors_14d": 3,
           "clones_14d": 14,
           "unique_cloners_14d": 12,
+          "language": "Python",
+          "created_at": "2025-02-21T17:04:07Z",
+          "updated_at": "2026-05-16T07:40:09Z",
+          "topics": [
+            "clip",
+            "mimic-cxr",
+            "multimodal",
+            "multimodal-learning",
+            "quilt",
+            "shared-encoder"
+          ]
+        },
+        {
+          "repo_id": "VectorInstitute/shared-encoder",
+          "name": "shared-encoder",
+          "timestamp": "2026-12-07T12:03:07.905160+00:00",
+          "stars": 10,
+          "forks": 1,
+          "watchers": 4,
+          "open_issues": 3,
+          "size": 157,
+          "views_14d": 6,
+          "unique_visitors_14d": 4,
+          "clones_14d": 21,
+          "unique_cloners_14d": 17,
           "language": "Python",
           "created_at": "2025-02-21T17:04:07Z",
           "updated_at": "2026-05-16T07:40:09Z",
@@ -14991,6 +15201,31 @@
             "ml",
             "privacy"
           ]
+        },
+        {
+          "repo_id": "VectorInstitute/privacy-enhancing-techniques",
+          "name": "privacy-enhancing-techniques",
+          "timestamp": "2026-12-07T12:02:56.889689+00:00",
+          "stars": 16,
+          "forks": 9,
+          "watchers": 16,
+          "open_issues": 0,
+          "size": 35253,
+          "views_14d": 3,
+          "unique_visitors_14d": 3,
+          "clones_14d": 23,
+          "unique_cloners_14d": 20,
+          "language": "Jupyter Notebook",
+          "created_at": "2021-09-28T17:43:56Z",
+          "updated_at": "2026-10-19T02:04:29Z",
+          "topics": [
+            "differential-privacy",
+            "encryption",
+            "federated-learning",
+            "machine-learning",
+            "ml",
+            "privacy"
+          ]
         }
       ]
     },
@@ -16514,6 +16749,29 @@
             "self-distillation",
             "self-supervised-learning"
           ]
+        },
+        {
+          "repo_id": "VectorInstitute/self-supervised-learning",
+          "name": "self-supervised-learning",
+          "timestamp": "2026-12-07T12:03:12.500727+00:00",
+          "stars": 4,
+          "forks": 0,
+          "watchers": 18,
+          "open_issues": 0,
+          "size": 84026,
+          "views_14d": 2,
+          "unique_visitors_14d": 2,
+          "clones_14d": 3,
+          "unique_cloners_14d": 3,
+          "language": "Jupyter Notebook",
+          "created_at": "2023-08-17T15:25:42Z",
+          "updated_at": "2026-03-10T18:24:47Z",
+          "topics": [
+            "contrastive-learning",
+            "masked-modelling",
+            "self-distillation",
+            "self-supervised-learning"
+          ]
         }
       ]
     },
@@ -17707,6 +17965,24 @@
           "created_at": "2024-01-29T19:34:13Z",
           "updated_at": "2026-10-24T23:39:21Z",
           "topics": []
+        },
+        {
+          "repo_id": "VectorInstitute/FLorist",
+          "name": "FLorist",
+          "timestamp": "2026-12-07T12:02:44.898129+00:00",
+          "stars": 10,
+          "forks": 1,
+          "watchers": 4,
+          "open_issues": 26,
+          "size": 5064,
+          "views_14d": 34,
+          "unique_visitors_14d": 34,
+          "clones_14d": 302,
+          "unique_cloners_14d": 86,
+          "language": "CSS",
+          "created_at": "2024-01-29T19:34:13Z",
+          "updated_at": "2026-10-24T23:39:21Z",
+          "topics": []
         }
       ]
     },
@@ -18896,6 +19172,24 @@
           "unique_visitors_14d": 1,
           "clones_14d": 8,
           "unique_cloners_14d": 7,
+          "language": "Python",
+          "created_at": "2025-11-21T16:57:41Z",
+          "updated_at": "2026-05-04T03:43:59Z",
+          "topics": []
+        },
+        {
+          "repo_id": "VectorInstitute/bias-in-the-picture-benchmark",
+          "name": "bias-in-the-picture-benchmark",
+          "timestamp": "2026-12-07T12:02:46.639524+00:00",
+          "stars": 3,
+          "forks": 1,
+          "watchers": 0,
+          "open_issues": 1,
+          "size": 9705,
+          "views_14d": 4,
+          "unique_visitors_14d": 4,
+          "clones_14d": 9,
+          "unique_cloners_14d": 8,
           "language": "Python",
           "created_at": "2025-11-21T16:57:41Z",
           "updated_at": "2026-05-04T03:43:59Z",
@@ -20357,6 +20651,28 @@
             "llms",
             "rag"
           ]
+        },
+        {
+          "repo_id": "VectorInstitute/kg-rag",
+          "name": "kg-rag",
+          "timestamp": "2026-12-07T12:03:23.730732+00:00",
+          "stars": 54,
+          "forks": 15,
+          "watchers": 3,
+          "open_issues": 1,
+          "size": 44046,
+          "views_14d": 28,
+          "unique_visitors_14d": 24,
+          "clones_14d": 56,
+          "unique_cloners_14d": 46,
+          "language": "Python",
+          "created_at": "2024-12-11T17:22:56Z",
+          "updated_at": "2026-10-14T08:55:16Z",
+          "topics": [
+            "knowledge-graph",
+            "llms",
+            "rag"
+          ]
         }
       ]
     },
@@ -21786,6 +22102,28 @@
           "unique_visitors_14d": 9,
           "clones_14d": 9,
           "unique_cloners_14d": 6,
+          "language": "Jupyter Notebook",
+          "created_at": "2024-09-19T15:22:45Z",
+          "updated_at": "2026-06-03T18:49:01Z",
+          "topics": [
+            "ai",
+            "interpretability",
+            "machine-learning"
+          ]
+        },
+        {
+          "repo_id": "VectorInstitute/interpretability",
+          "name": "interpretability",
+          "timestamp": "2026-12-07T12:02:48.430175+00:00",
+          "stars": 8,
+          "forks": 0,
+          "watchers": 7,
+          "open_issues": 3,
+          "size": 552945,
+          "views_14d": 16,
+          "unique_visitors_14d": 9,
+          "clones_14d": 13,
+          "unique_cloners_14d": 11,
           "language": "Jupyter Notebook",
           "created_at": "2024-09-19T15:22:45Z",
           "updated_at": "2026-06-03T18:49:01Z",
@@ -23753,6 +24091,37 @@
             "vllm",
             "vlm"
           ]
+        },
+        {
+          "repo_id": "VectorInstitute/vector-inference",
+          "name": "vector-inference",
+          "timestamp": "2026-12-07T12:02:43.951508+00:00",
+          "stars": 111,
+          "forks": 15,
+          "watchers": 7,
+          "open_issues": 13,
+          "size": 26791,
+          "views_14d": 93,
+          "unique_visitors_14d": 50,
+          "clones_14d": 645,
+          "unique_cloners_14d": 176,
+          "language": "Python",
+          "created_at": "2024-03-06T01:36:48Z",
+          "updated_at": "2026-11-04T01:03:21Z",
+          "topics": [
+            "audio-transcription",
+            "inference",
+            "llm",
+            "llm-infernece",
+            "llm-infrastructure",
+            "multimodal",
+            "reward-model",
+            "sglang",
+            "speech-to-text",
+            "text-embedding",
+            "vllm",
+            "vlm"
+          ]
         }
       ]
     },
@@ -25144,6 +25513,27 @@
             "diffusion-models",
             "synthetic-data"
           ]
+        },
+        {
+          "repo_id": "VectorInstitute/diffusion-models",
+          "name": "diffusion-models",
+          "timestamp": "2026-12-07T12:03:13.486599+00:00",
+          "stars": 5,
+          "forks": 1,
+          "watchers": 10,
+          "open_issues": 9,
+          "size": 272706,
+          "views_14d": 7,
+          "unique_visitors_14d": 7,
+          "clones_14d": 26,
+          "unique_cloners_14d": 16,
+          "language": "Jupyter Notebook",
+          "created_at": "2024-06-12T17:52:14Z",
+          "updated_at": "2026-10-25T02:27:12Z",
+          "topics": [
+            "diffusion-models",
+            "synthetic-data"
+          ]
         }
       ]
     },
@@ -26333,6 +26723,24 @@
           "unique_visitors_14d": 20,
           "clones_14d": 57,
           "unique_cloners_14d": 31,
+          "language": "Jupyter Notebook",
+          "created_at": "2024-09-12T17:32:48Z",
+          "updated_at": "2026-07-07T13:29:46Z",
+          "topics": []
+        },
+        {
+          "repo_id": "VectorInstitute/pmc-data-extraction",
+          "name": "pmc-data-extraction",
+          "timestamp": "2026-12-07T12:03:06.973986+00:00",
+          "stars": 18,
+          "forks": 2,
+          "watchers": 1,
+          "open_issues": 9,
+          "size": 13501,
+          "views_14d": 19,
+          "unique_visitors_14d": 14,
+          "clones_14d": 89,
+          "unique_cloners_14d": 38,
           "language": "Jupyter Notebook",
           "created_at": "2024-09-12T17:32:48Z",
           "updated_at": "2026-07-07T13:29:46Z",
@@ -27713,6 +28121,27 @@
             "ai",
             "deployment"
           ]
+        },
+        {
+          "repo_id": "VectorInstitute/ai-deployment",
+          "name": "ai-deployment",
+          "timestamp": "2026-12-07T12:03:14.394773+00:00",
+          "stars": 9,
+          "forks": 28,
+          "watchers": 4,
+          "open_issues": 0,
+          "size": 18502,
+          "views_14d": 3,
+          "unique_visitors_14d": 3,
+          "clones_14d": 50,
+          "unique_cloners_14d": 39,
+          "language": "Python",
+          "created_at": "2024-06-03T19:08:04Z",
+          "updated_at": "2026-06-03T18:48:58Z",
+          "topics": [
+            "ai",
+            "deployment"
+          ]
         }
       ]
     },
@@ -28902,6 +29331,24 @@
           "unique_visitors_14d": 3,
           "clones_14d": 12,
           "unique_cloners_14d": 7,
+          "language": "Python",
+          "created_at": "2024-10-09T20:05:04Z",
+          "updated_at": "2025-09-01T03:13:59Z",
+          "topics": []
+        },
+        {
+          "repo_id": "VectorInstitute/bias-mitigation-unlearning",
+          "name": "bias-mitigation-unlearning",
+          "timestamp": "2026-12-07T12:02:54.063835+00:00",
+          "stars": 3,
+          "forks": 2,
+          "watchers": 1,
+          "open_issues": 6,
+          "size": 383,
+          "views_14d": 1,
+          "unique_visitors_14d": 1,
+          "clones_14d": 13,
+          "unique_cloners_14d": 9,
           "language": "Python",
           "created_at": "2024-10-09T20:05:04Z",
           "updated_at": "2025-09-01T03:13:59Z",
@@ -30282,6 +30729,27 @@
             "rag",
             "retrieval-augmented-generation"
           ]
+        },
+        {
+          "repo_id": "vectorinstitute/retrieval-augmented-generation",
+          "name": "retrieval-augmented-generation",
+          "timestamp": "2026-12-07T12:03:08.825267+00:00",
+          "stars": 38,
+          "forks": 24,
+          "watchers": 20,
+          "open_issues": 2,
+          "size": 51193,
+          "views_14d": 18,
+          "unique_visitors_14d": 7,
+          "clones_14d": 157,
+          "unique_cloners_14d": 42,
+          "language": "Jupyter Notebook",
+          "created_at": "2023-11-30T19:17:30Z",
+          "updated_at": "2026-11-03T00:25:52Z",
+          "topics": [
+            "rag",
+            "retrieval-augmented-generation"
+          ]
         }
       ]
     },
@@ -31636,6 +32104,29 @@
           "unique_visitors_14d": 9,
           "clones_14d": 82,
           "unique_cloners_14d": 44,
+          "language": "Python",
+          "created_at": "2025-05-22T15:49:19Z",
+          "updated_at": "2026-10-23T12:49:41Z",
+          "topics": [
+            "interpretability",
+            "interpretability-and-explainability",
+            "neural-additive-models",
+            "survival-analysis"
+          ]
+        },
+        {
+          "repo_id": "VectorInstitute/crisp-nam",
+          "name": "crisp-nam",
+          "timestamp": "2026-12-07T12:02:50.237684+00:00",
+          "stars": 3,
+          "forks": 0,
+          "watchers": 0,
+          "open_issues": 0,
+          "size": 41096,
+          "views_14d": 12,
+          "unique_visitors_14d": 5,
+          "clones_14d": 49,
+          "unique_cloners_14d": 45,
           "language": "Python",
           "created_at": "2025-05-22T15:49:19Z",
           "updated_at": "2026-10-23T12:49:41Z",
@@ -33366,6 +33857,32 @@
             "zero-shot-classification",
             "zero-shot-retrieval"
           ]
+        },
+        {
+          "repo_id": "VectorInstitute/mmlearn",
+          "name": "mmlearn",
+          "timestamp": "2026-12-07T12:03:21.132750+00:00",
+          "stars": 20,
+          "forks": 3,
+          "watchers": 4,
+          "open_issues": 4,
+          "size": 8341,
+          "views_14d": 13,
+          "unique_visitors_14d": 12,
+          "clones_14d": 611,
+          "unique_cloners_14d": 148,
+          "language": "Python",
+          "created_at": "2024-08-07T18:50:11Z",
+          "updated_at": "2026-11-02T18:35:22Z",
+          "topics": [
+            "clip",
+            "contrastive-learning",
+            "i-jepa",
+            "multi-task-learning",
+            "multimodal-learning",
+            "zero-shot-classification",
+            "zero-shot-retrieval"
+          ]
         }
       ]
     },
@@ -34742,6 +35259,27 @@
             "alignment",
             "fine-tuning"
           ]
+        },
+        {
+          "repo_id": "VectorInstitute/finetuning-and-alignment",
+          "name": "finetuning-and-alignment",
+          "timestamp": "2026-12-07T12:02:51.117299+00:00",
+          "stars": 16,
+          "forks": 3,
+          "watchers": 30,
+          "open_issues": 0,
+          "size": 27777,
+          "views_14d": 2,
+          "unique_visitors_14d": 2,
+          "clones_14d": 7,
+          "unique_cloners_14d": 7,
+          "language": "Jupyter Notebook",
+          "created_at": "2024-05-14T03:18:04Z",
+          "updated_at": "2026-08-20T19:06:06Z",
+          "topics": [
+            "alignment",
+            "fine-tuning"
+          ]
         }
       ]
     },
@@ -35935,6 +36473,24 @@
           "created_at": "2025-10-15T20:14:06Z",
           "updated_at": "2026-10-19T02:00:42Z",
           "topics": []
+        },
+        {
+          "repo_id": "VectorInstitute/masksql",
+          "name": "masksql",
+          "timestamp": "2026-12-07T12:03:16.319578+00:00",
+          "stars": 3,
+          "forks": 1,
+          "watchers": 0,
+          "open_issues": 31,
+          "size": 9439,
+          "views_14d": 24,
+          "unique_visitors_14d": 19,
+          "clones_14d": 21,
+          "unique_cloners_14d": 14,
+          "language": "Python",
+          "created_at": "2025-10-15T20:14:06Z",
+          "updated_at": "2026-10-19T02:00:42Z",
+          "topics": []
         }
       ]
     },
@@ -37124,6 +37680,24 @@
           "unique_visitors_14d": 0,
           "clones_14d": 25,
           "unique_cloners_14d": 20,
+          "language": "Python",
+          "created_at": "2025-01-08T20:10:48Z",
+          "updated_at": "2025-12-04T03:29:22Z",
+          "topics": []
+        },
+        {
+          "repo_id": "VectorInstitute/fair-sense-ai",
+          "name": "fair-sense-ai",
+          "timestamp": "2026-12-07T12:03:24.668725+00:00",
+          "stars": 6,
+          "forks": 2,
+          "watchers": 0,
+          "open_issues": 0,
+          "size": 13906,
+          "views_14d": 0,
+          "unique_visitors_14d": 0,
+          "clones_14d": 27,
+          "unique_cloners_14d": 22,
           "language": "Python",
           "created_at": "2025-01-08T20:10:48Z",
           "updated_at": "2025-12-04T03:29:22Z",
@@ -38783,6 +39357,31 @@
             "healthcare",
             "machine-learning"
           ]
+        },
+        {
+          "repo_id": "VectorInstitute/FL4Health",
+          "name": "FL4Health",
+          "timestamp": "2026-12-07T12:03:18.146514+00:00",
+          "stars": 57,
+          "forks": 19,
+          "watchers": 3,
+          "open_issues": 42,
+          "size": 244537,
+          "views_14d": 93,
+          "unique_visitors_14d": 46,
+          "clones_14d": 1665,
+          "unique_cloners_14d": 140,
+          "language": "Python",
+          "created_at": "2022-09-16T12:54:29Z",
+          "updated_at": "2026-10-08T14:00:12Z",
+          "topics": [
+            "deep-learning",
+            "distributed-learning",
+            "federated-learning",
+            "federated-learning-framework",
+            "healthcare",
+            "machine-learning"
+          ]
         }
       ]
     },
@@ -39918,6 +40517,24 @@
           "unique_visitors_14d": 2,
           "clones_14d": 9,
           "unique_cloners_14d": 7,
+          "language": "Python",
+          "created_at": "2025-06-09T17:34:32Z",
+          "updated_at": "2025-11-25T20:14:47Z",
+          "topics": []
+        },
+        {
+          "repo_id": "VectorInstitute/linguamark",
+          "name": "linguamark",
+          "timestamp": "2026-12-07T12:03:00.680752+00:00",
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "open_issues": 0,
+          "size": 17052,
+          "views_14d": 1,
+          "unique_visitors_14d": 1,
+          "clones_14d": 7,
+          "unique_cloners_14d": 6,
           "language": "Python",
           "created_at": "2025-06-09T17:34:32Z",
           "updated_at": "2025-11-25T20:14:47Z",
@@ -41313,6 +41930,28 @@
             "multimodal-large-language-models",
             "vlm"
           ]
+        },
+        {
+          "repo_id": "VectorInstitute/humanibench",
+          "name": "humanibench",
+          "timestamp": "2026-12-07T12:02:49.362511+00:00",
+          "stars": 10,
+          "forks": 3,
+          "watchers": 1,
+          "open_issues": 10,
+          "size": 23635,
+          "views_14d": 5,
+          "unique_visitors_14d": 5,
+          "clones_14d": 116,
+          "unique_cloners_14d": 107,
+          "language": "Python",
+          "created_at": "2025-01-28T14:55:04Z",
+          "updated_at": "2026-09-27T02:36:31Z",
+          "topics": [
+            "evaluation-framework",
+            "multimodal-large-language-models",
+            "vlm"
+          ]
         }
       ]
     },
@@ -42412,6 +43051,24 @@
           "unique_visitors_14d": 18,
           "clones_14d": 203,
           "unique_cloners_14d": 114,
+          "language": "Python",
+          "created_at": "2023-10-11T15:26:23Z",
+          "updated_at": "2026-09-18T02:37:13Z",
+          "topics": []
+        },
+        {
+          "repo_id": "VectorInstitute/vbll",
+          "name": "vbll",
+          "timestamp": "2026-12-07T12:03:19.343384+00:00",
+          "stars": 82,
+          "forks": 11,
+          "watchers": 2,
+          "open_issues": 6,
+          "size": 551,
+          "views_14d": 53,
+          "unique_visitors_14d": 20,
+          "clones_14d": 173,
+          "unique_cloners_14d": 118,
           "language": "Python",
           "created_at": "2023-10-11T15:26:23Z",
           "updated_at": "2026-09-18T02:37:13Z",
@@ -43681,6 +44338,27 @@
             "hvac-control",
             "reinforcement-learning"
           ]
+        },
+        {
+          "repo_id": "VectorInstitute/HV-Ai-C",
+          "name": "HV-Ai-C",
+          "timestamp": "2026-12-07T12:03:10.722425+00:00",
+          "stars": 83,
+          "forks": 26,
+          "watchers": 7,
+          "open_issues": 1,
+          "size": 223,
+          "views_14d": 33,
+          "unique_visitors_14d": 22,
+          "clones_14d": 16,
+          "unique_cloners_14d": 15,
+          "language": "Python",
+          "created_at": "2022-03-03T16:55:04Z",
+          "updated_at": "2026-11-25T01:54:00Z",
+          "topics": [
+            "hvac-control",
+            "reinforcement-learning"
+          ]
         }
       ]
     },
@@ -44748,6 +45426,24 @@
           "created_at": "2025-03-18T18:06:25Z",
           "updated_at": "2026-10-19T02:03:07Z",
           "topics": []
+        },
+        {
+          "repo_id": "VectorInstitute/mcp-goodnews",
+          "name": "mcp-goodnews",
+          "timestamp": "2026-12-07T12:02:58.689640+00:00",
+          "stars": 48,
+          "forks": 9,
+          "watchers": 0,
+          "open_issues": 2,
+          "size": 101,
+          "views_14d": 7,
+          "unique_visitors_14d": 7,
+          "clones_14d": 73,
+          "unique_cloners_14d": 46,
+          "language": "Python",
+          "created_at": "2025-03-18T18:06:25Z",
+          "updated_at": "2026-10-19T02:03:07Z",
+          "topics": []
         }
       ]
     },
@@ -45703,6 +46399,24 @@
           "unique_visitors_14d": 7,
           "clones_14d": 241,
           "unique_cloners_14d": 64,
+          "language": "TypeScript",
+          "created_at": "2025-01-17T16:11:31Z",
+          "updated_at": "2026-11-10T00:28:56Z",
+          "topics": []
+        },
+        {
+          "repo_id": "VectorInstitute/aieng-template-webpage",
+          "name": "aieng-template-webpage",
+          "timestamp": "2026-12-07T12:03:20.221158+00:00",
+          "stars": 1,
+          "forks": 0,
+          "watchers": 1,
+          "open_issues": 1,
+          "size": 1368,
+          "views_14d": 16,
+          "unique_visitors_14d": 6,
+          "clones_14d": 268,
+          "unique_cloners_14d": 68,
           "language": "TypeScript",
           "created_at": "2025-01-17T16:11:31Z",
           "updated_at": "2026-11-10T00:28:56Z",
@@ -46818,6 +47532,27 @@
           "unique_visitors_14d": 7,
           "clones_14d": 577,
           "unique_cloners_14d": 170,
+          "language": "Python",
+          "created_at": "2025-01-20T16:19:12Z",
+          "updated_at": "2026-11-12T01:27:17Z",
+          "topics": [
+            "python3",
+            "template"
+          ]
+        },
+        {
+          "repo_id": "VectorInstitute/aieng-template-uv",
+          "name": "aieng-template-uv",
+          "timestamp": "2026-12-07T12:02:55.033343+00:00",
+          "stars": 9,
+          "forks": 1,
+          "watchers": 2,
+          "open_issues": 0,
+          "size": 2683,
+          "views_14d": 10,
+          "unique_visitors_14d": 7,
+          "clones_14d": 472,
+          "unique_cloners_14d": 162,
           "language": "Python",
           "created_at": "2025-01-20T16:19:12Z",
           "updated_at": "2026-11-12T01:27:17Z",
@@ -47988,6 +48723,28 @@
           "unique_visitors_14d": 6,
           "clones_14d": 388,
           "unique_cloners_14d": 143,
+          "language": "Jupyter Notebook",
+          "created_at": "2024-04-24T22:30:50Z",
+          "updated_at": "2026-11-11T01:26:35Z",
+          "topics": [
+            "ai",
+            "implementation",
+            "template"
+          ]
+        },
+        {
+          "repo_id": "VectorInstitute/aieng-template-implementation",
+          "name": "aieng-template-implementation",
+          "timestamp": "2026-12-07T12:03:01.608574+00:00",
+          "stars": 1,
+          "forks": 0,
+          "watchers": 5,
+          "open_issues": 4,
+          "size": 8652,
+          "views_14d": 5,
+          "unique_visitors_14d": 4,
+          "clones_14d": 328,
+          "unique_cloners_14d": 127,
           "language": "Jupyter Notebook",
           "created_at": "2024-04-24T22:30:50Z",
           "updated_at": "2026-11-11T01:26:35Z",
@@ -49275,6 +50032,24 @@
           "created_at": "2022-03-14T14:55:29Z",
           "updated_at": "2025-05-15T22:16:23Z",
           "topics": []
+        },
+        {
+          "repo_id": "VectorInstitute/aieng-template-poetry",
+          "name": "aieng-template-poetry",
+          "timestamp": "2026-12-07T12:03:03.521088+00:00",
+          "stars": 4,
+          "forks": 0,
+          "watchers": 4,
+          "open_issues": 6,
+          "size": 831,
+          "views_14d": 8,
+          "unique_visitors_14d": 7,
+          "clones_14d": 12,
+          "unique_cloners_14d": 9,
+          "language": "Python",
+          "created_at": "2022-03-14T14:55:29Z",
+          "updated_at": "2025-05-15T22:16:23Z",
+          "topics": []
         }
       ]
     },
@@ -50234,6 +51009,24 @@
           "created_at": "2025-01-23T16:19:25Z",
           "updated_at": "2026-11-06T00:27:20Z",
           "topics": []
+        },
+        {
+          "repo_id": "VectorInstitute/aieng-template-blog",
+          "name": "aieng-template-blog",
+          "timestamp": "2026-12-07T12:03:05.296653+00:00",
+          "stars": 4,
+          "forks": 0,
+          "watchers": 1,
+          "open_issues": 0,
+          "size": 1937,
+          "views_14d": 8,
+          "unique_visitors_14d": 7,
+          "clones_14d": 221,
+          "unique_cloners_14d": 89,
+          "language": "JavaScript",
+          "created_at": "2025-01-23T16:19:25Z",
+          "updated_at": "2026-11-06T00:27:20Z",
+          "topics": []
         }
       ]
     },
@@ -51031,6 +51824,24 @@
           "created_at": "2025-05-22T12:00:16Z",
           "updated_at": "2026-10-22T14:41:22Z",
           "topics": []
+        },
+        {
+          "repo_id": "VectorInstitute/agent-bootcamp",
+          "name": "agent-bootcamp",
+          "timestamp": "2026-12-07T12:03:11.566690+00:00",
+          "stars": 26,
+          "forks": 106,
+          "watchers": 5,
+          "open_issues": 22,
+          "size": 12335,
+          "views_14d": 27,
+          "unique_visitors_14d": 22,
+          "clones_14d": 71,
+          "unique_cloners_14d": 50,
+          "language": "Python",
+          "created_at": "2025-05-22T12:00:16Z",
+          "updated_at": "2026-10-22T14:41:22Z",
+          "topics": []
         }
       ]
     },
@@ -51752,6 +52563,24 @@
           "unique_visitors_14d": 47,
           "clones_14d": 468,
           "unique_cloners_14d": 77,
+          "language": "Python",
+          "created_at": "2025-11-11T14:54:31Z",
+          "updated_at": "2026-11-10T00:25:03Z",
+          "topics": []
+        },
+        {
+          "repo_id": "VectorInstitute/eval-agents",
+          "name": "eval-agents",
+          "timestamp": "2026-12-07T12:03:09.782331+00:00",
+          "stars": 12,
+          "forks": 60,
+          "watchers": 1,
+          "open_issues": 8,
+          "size": 4234,
+          "views_14d": 51,
+          "unique_visitors_14d": 37,
+          "clones_14d": 130,
+          "unique_cloners_14d": 74,
           "language": "Python",
           "created_at": "2025-11-11T14:54:31Z",
           "updated_at": "2026-11-10T00:25:03Z",
@@ -52559,6 +53388,27 @@
             "mvp",
             "template"
           ]
+        },
+        {
+          "repo_id": "VectorInstitute/aieng-template-cloudrun-vllm",
+          "name": "aieng-template-cloudrun-vllm",
+          "timestamp": "2026-12-07T12:03:02.642334+00:00",
+          "stars": 2,
+          "forks": 1,
+          "watchers": 1,
+          "open_issues": 0,
+          "size": 2985,
+          "views_14d": 3,
+          "unique_visitors_14d": 3,
+          "clones_14d": 104,
+          "unique_cloners_14d": 60,
+          "language": "CSS",
+          "created_at": "2025-04-09T15:30:01Z",
+          "updated_at": "2026-11-10T00:26:55Z",
+          "topics": [
+            "mvp",
+            "template"
+          ]
         }
       ]
     },
@@ -53208,6 +54058,27 @@
           "unique_visitors_14d": 5,
           "clones_14d": 505,
           "unique_cloners_14d": 157,
+          "language": "Python",
+          "created_at": "2026-02-02T16:42:34Z",
+          "updated_at": "2026-10-17T00:41:56Z",
+          "topics": [
+            "evals",
+            "mlflow"
+          ]
+        },
+        {
+          "repo_id": "VectorInstitute/inspect-mlflow",
+          "name": "inspect-mlflow",
+          "timestamp": "2026-12-07T12:03:25.486105+00:00",
+          "stars": 9,
+          "forks": 1,
+          "watchers": 1,
+          "open_issues": 0,
+          "size": 11732,
+          "views_14d": 6,
+          "unique_visitors_14d": 6,
+          "clones_14d": 532,
+          "unique_cloners_14d": 163,
           "language": "Python",
           "created_at": "2026-02-02T16:42:34Z",
           "updated_at": "2026-10-17T00:41:56Z",
@@ -54150,6 +55021,36 @@
             "speech-to-text",
             "vllm"
           ]
+        },
+        {
+          "repo_id": "VectorInstitute/infermesh",
+          "name": "infermesh",
+          "timestamp": "2026-12-07T12:03:22.894705+00:00",
+          "stars": 4,
+          "forks": 0,
+          "watchers": 0,
+          "open_issues": 2,
+          "size": 1501,
+          "views_14d": 1,
+          "unique_visitors_14d": 1,
+          "clones_14d": 38,
+          "unique_cloners_14d": 22,
+          "language": "Python",
+          "created_at": "2026-04-16T16:21:57Z",
+          "updated_at": "2026-10-25T12:18:11Z",
+          "topics": [
+            "batch-processing",
+            "cli",
+            "embeddings",
+            "llm",
+            "llm-inference",
+            "llmops",
+            "openai-compatible",
+            "python",
+            "rate-limiting",
+            "speech-to-text",
+            "vllm"
+          ]
         }
       ]
     },
@@ -54709,6 +55610,24 @@
           "unique_visitors_14d": 10,
           "clones_14d": 27,
           "unique_cloners_14d": 21,
+          "language": "Jupyter Notebook",
+          "created_at": "2025-11-10T14:03:47Z",
+          "updated_at": "2026-11-10T20:17:45Z",
+          "topics": []
+        },
+        {
+          "repo_id": "VectorInstitute/interpretability-llms-agents",
+          "name": "interpretability-llms-agents",
+          "timestamp": "2026-12-07T12:02:47.558290+00:00",
+          "stars": 6,
+          "forks": 38,
+          "watchers": 0,
+          "open_issues": 4,
+          "size": 10886,
+          "views_14d": 29,
+          "unique_visitors_14d": 11,
+          "clones_14d": 19,
+          "unique_cloners_14d": 17,
           "language": "Jupyter Notebook",
           "created_at": "2025-11-10T14:03:47Z",
           "updated_at": "2026-11-10T20:17:45Z",
@@ -55338,6 +56257,26 @@
           "topics": [
             "podman"
           ]
+        },
+        {
+          "repo_id": "VectorInstitute/inspect-podman",
+          "name": "inspect-podman",
+          "timestamp": "2026-12-07T12:03:17.267955+00:00",
+          "stars": 14,
+          "forks": 2,
+          "watchers": 0,
+          "open_issues": 2,
+          "size": 3046,
+          "views_14d": 12,
+          "unique_visitors_14d": 9,
+          "clones_14d": 287,
+          "unique_cloners_14d": 98,
+          "language": "Python",
+          "created_at": "2026-01-18T08:02:12Z",
+          "updated_at": "2026-12-01T06:42:06Z",
+          "topics": [
+            "podman"
+          ]
         }
       ]
     },
@@ -55757,6 +56696,24 @@
           "created_at": "2026-03-30T17:49:34Z",
           "updated_at": "2026-11-02T06:13:48Z",
           "topics": []
+        },
+        {
+          "repo_id": "VectorInstitute/agentic-forecasting",
+          "name": "agentic-forecasting",
+          "timestamp": "2026-12-07T12:03:04.301290+00:00",
+          "stars": 18,
+          "forks": 65,
+          "watchers": 0,
+          "open_issues": 15,
+          "size": 57643,
+          "views_14d": 80,
+          "unique_visitors_14d": 39,
+          "clones_14d": 202,
+          "unique_cloners_14d": 46,
+          "language": "Jupyter Notebook",
+          "created_at": "2026-03-30T17:49:34Z",
+          "updated_at": "2026-11-02T06:13:48Z",
+          "topics": []
         }
       ]
     },
@@ -56163,6 +57120,24 @@
           "repo_id": "VectorInstitute/aspis",
           "name": "aspis",
           "timestamp": "2026-11-30T12:03:30.394250+00:00",
+          "stars": 5,
+          "forks": 0,
+          "watchers": 1,
+          "open_issues": 15,
+          "size": 3624,
+          "views_14d": null,
+          "unique_visitors_14d": null,
+          "clones_14d": null,
+          "unique_cloners_14d": null,
+          "language": "Python",
+          "created_at": "2025-07-03T16:37:19Z",
+          "updated_at": "2026-11-25T03:22:58Z",
+          "topics": []
+        },
+        {
+          "repo_id": "VectorInstitute/aspis",
+          "name": "aspis",
+          "timestamp": "2026-12-07T12:02:55.966073+00:00",
           "stars": 5,
           "forks": 0,
           "watchers": 1,
@@ -56710,9 +57685,32 @@
             "fairness-assessment",
             "llms-txt"
           ]
+        },
+        {
+          "repo_id": "VectorInstitute/unbias-plus",
+          "name": "unbias-plus",
+          "timestamp": "2026-12-07T12:02:52.047175+00:00",
+          "stars": 18,
+          "forks": 4,
+          "watchers": 1,
+          "open_issues": 5,
+          "size": 11264,
+          "views_14d": 33,
+          "unique_visitors_14d": 15,
+          "clones_14d": 113,
+          "unique_cloners_14d": 89,
+          "language": "Python",
+          "created_at": "2026-02-27T18:56:16Z",
+          "updated_at": "2026-12-01T06:34:08Z",
+          "topics": [
+            "analysis",
+            "bias-detection",
+            "fairness-assessment",
+            "llms-txt"
+          ]
         }
       ]
     }
   },
-  "last_updated": "2026-11-30T12:03:35.968571+00:00"
+  "last_updated": "2026-12-07T12:03:25.486105+00:00"
 }
